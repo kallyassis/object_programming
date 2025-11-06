@@ -14,6 +14,19 @@ console.log(Kally);
 console.log(felipe);
 
 
+function vagaDeEmprego(nome, idade, estado,  profissao, hierarquia) {
+    this.profissao = profissao;
+    this.hierarquia = hierarquia;
+
+    pessoa.call(this, nome, idade, estado);
+}
+
+const candidato = new vagaDeEmprego("Heitor", 22, "MG", "Programador front-end", "junior")
+
+console.log(candidato);
+
+
+
 
 function aluno( nome, idade, estado, sala, serie, aprovado) {
     this.sala = sala;
@@ -23,8 +36,6 @@ function aluno( nome, idade, estado, sala, serie, aprovado) {
     this.getAprovado = function() {
         return _aprovado
     }
-
-
     pessoa.call(this, nome, idade, estado);
 }
 
